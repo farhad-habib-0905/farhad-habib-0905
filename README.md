@@ -1,4 +1,4 @@
-I am a Senior Web Developer with over 10 years of experience. 
+I am a Senior Web Developer with over 20 years of experience. 
 As a Full Stack Developer, I have an expertise of Front & Back End development.
 My passion lies in building efficient, scalable applications with clean and maintainable code.
 
@@ -31,15 +31,6 @@ My passion lies in building efficient, scalable applications with clean and main
 **Proficient in Shopify**
 - Proficient in Liquid, along with HTML, CSS, JavaScript, and JSON.
 - Experienced in theme customization
-
-**Proficient in React and Vue**
-- Well-versed in building mobile responsive and visual appealing front-end using Material UI, Tailwind CSS, Bootstrap
-- Familiar with Next. Nuxt, Vuex, Qusar
-- Good experience in Redux, Saga, Thunk, Sequelize, Knex
-
-**Experienced in API Integration**
-
-**Experienced in Payment Gateway Integration**
 
 **Database**
 MySQL, MongoDB, GraphQL, PostgreSQL
